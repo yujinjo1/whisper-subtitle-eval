@@ -149,6 +149,3 @@ Whisper 결과 → 후보정 → 평가 전체 파이프라인을 실험하기 �
        * dong_375_cleaned.srt: test.py를 통해 후처리된 개선된 AI
          결과물입니다.
 
----
-
-혹시 제가 지금 바로 **README.md 파일 생성 → git commit & push**까지 하는 단계 명령어도 적어드릴까요?
